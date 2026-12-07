@@ -1,0 +1,21 @@
+{
+  "name": "auction-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sealed-bid auction engine for Shopify stores. Bid rules, sealed max storage, tamper-evident ledger, payment follow-up, and a simulated-bidder test suite.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc -p .",
+    "sim": "node sim/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "typescript": "^5.9.3"
+  }
+}
